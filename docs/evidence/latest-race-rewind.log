@@ -1,0 +1,74 @@
+race-rewind 1.0.0: loading (enabled=1, test_mode=0)
+race-rewind: target image base=0x7ffbf3880000 size=0xb06d000 timestamp=0x6af783d4 build=1.0.2.1
+race-rewind: race timer hooks scaled=on unscaled=on
+race-rewind 1.0.0 ready: race_mode=on slipstream=on opponents=on controls=on hud=on test_mode=off
+race-rewind: 4 race opponent(s) known
+race-rewind: 15 race opponent(s) known
+race-rewind: race start detected by the title hooks
+race-rewind: vehicle damage disabled for 16 race vehicle(s)
+race-rewind: scaled clock frozen: raw=215501 base=0 display=215501
+race-rewind: freeze at (-6784.15, 2143.57, 18.20), 16 vehicle(s), 2.6s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 1.00..1.00; player engine 1.00 body 1.00
+race-rewind: rewind started (16 recorded vehicles, 2.6s buffer)
+race-rewind: scaled clock thawed: raw advanced 20 ms while frozen, commit back 1147 ms, new base 1167 ms
+race-rewind: resume health: player engine 1.00 body 1.00
+race-rewind: resumed at (-6762.45, 2168.47, 18.20), 1.1s behind the live point
+race-rewind: race timer rolled back by 1.1s (total 1.2s offset this race)
+race-rewind: scaled clock frozen: raw=217622 base=1167 display=216455
+race-rewind: freeze at (-6796.29, 2125.31, 18.20), 16 vehicle(s), 3.5s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 1.00..1.00; player engine 1.00 body 1.00
+race-rewind: rewind started (16 recorded vehicles, 3.5s buffer)
+race-rewind: scaled clock thawed: raw advanced 21 ms while frozen, commit back 2761 ms, new base 3949 ms
+race-rewind: resume health: player engine 1.00 body 1.00
+race-rewind: resumed at (-6752.24, 2181.81, 18.20), 2.8s behind the live point
+race-rewind: race timer rolled back by 2.8s (total 3.9s offset this race)
+race-rewind: scaled clock frozen: raw=257458 base=3949 display=253509
+race-rewind: freeze at (-6500.33, 2192.87, 20.87), 16 vehicle(s), 11.9s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 0.99..1.00; player engine 1.00 body 0.99
+race-rewind: rewind started (16 recorded vehicles, 11.9s buffer)
+race-rewind: scaled clock thawed: raw advanced 66 ms while frozen, commit back 11307 ms, new base 15322 ms
+race-rewind: resume health: player engine 1.00 body 0.99
+race-rewind: resumed at (-6616.92, 2007.03, 18.66), 11.3s behind the live point
+race-rewind: race timer rolled back by 11.3s (total 15.3s offset this race)
+race-rewind: scaled clock frozen: raw=355729 base=15322 display=340407
+race-rewind: freeze at (-7021.81, 2210.52, 16.09), 16 vehicle(s), 12.0s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 0.99..1.00; player engine 1.00 body 0.99
+race-rewind: rewind started (16 recorded vehicles, 12.0s buffer)
+race-rewind: scaled clock thawed: raw advanced 32 ms while frozen, commit back 3890 ms, new base 19244 ms
+race-rewind: resume health: player engine 1.00 body 0.99
+race-rewind: resumed at (-7164.04, 2112.09, 16.75), 3.9s behind the live point
+race-rewind: race timer rolled back by 3.9s (total 19.2s offset this race)
+race-rewind: scaled clock frozen: raw=429282 base=19244 display=410038
+race-rewind: freeze at (-6437.61, 1394.94, 26.82), 16 vehicle(s), 11.9s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 0.99..1.00; player engine 1.00 body 0.99
+race-rewind: rewind started (16 recorded vehicles, 11.9s buffer)
+race-rewind: scaled clock thawed: raw advanced 15 ms while frozen, commit back 1822 ms, new base 21081 ms
+race-rewind: resume health: player engine 1.00 body 0.99
+race-rewind: resumed at (-6404.97, 1486.10, 32.25), 1.8s behind the live point
+race-rewind: race timer rolled back by 1.8s (total 21.1s offset this race)
+race-rewind: scaled clock frozen: raw=431043 base=21081 display=409962
+race-rewind: freeze at (-6424.96, 1404.42, 28.05), 16 vehicle(s), 11.9s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 0.99..1.00; player engine 1.00 body 0.99
+race-rewind: rewind started (16 recorded vehicles, 11.9s buffer)
+race-rewind: scaled clock thawed: raw advanced 23 ms while frozen, commit back 1852 ms, new base 22956 ms
+race-rewind: resume health: player engine 1.00 body 0.99
+race-rewind: resumed at (-6404.20, 1492.28, 32.46), 1.9s behind the live point
+race-rewind: race timer rolled back by 1.9s (total 23.0s offset this race)
+race-rewind: scaled clock frozen: raw=498376 base=22956 display=475420
+race-rewind: freeze at (-6888.18, 2251.87, 18.22), 16 vehicle(s), 12.0s of history
+race-rewind: freeze detail: 15 opponent handle(s) known, 15 still exist, 15 captured besides the player
+race-rewind: freeze health: engine 1.00..1.00 body 0.99..1.00; player engine 1.00 body 0.99
+race-rewind: rewind started (16 recorded vehicles, 12.0s buffer)
+race-rewind: scaled clock thawed: raw advanced 23 ms while frozen, commit back 3383 ms, new base 26362 ms
+race-rewind: resume health: player engine 1.00 body 0.99
+race-rewind: resumed at (-7016.31, 2202.60, 16.28), 3.4s behind the live point
+race-rewind: race timer rolled back by 3.4s (total 26.4s offset this race)
+race-rewind: race end detected by the title hooks
+race-rewind: race vehicle damage restored
+race-rewind: script clock offsets restored after race end

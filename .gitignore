@@ -1,0 +1,14 @@
+# Build outputs and local release staging
+build/
+dist/
+verification/
+
+# Compiler / IDE artifacts
+.vs/
+*.asi
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.user
+*.suo
